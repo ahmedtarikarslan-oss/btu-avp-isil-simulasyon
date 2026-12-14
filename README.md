@@ -18,7 +18,7 @@ otomatik olarak raporlanır.
 
 ## 🧪 Simülasyonda Yer Alan Malzemeler
 
-Hesaplamalar oda sıcaklığındaki standart SI fiziksel sabitleri kullanılarak aşağıdaki 8 malzeme için eşzamanlı gerçekleştirilir (Suyun özgül ısısı $c_{su} = 4186\text{ J/kg}\cdot\text{K}$ sabit olarak tanımlanmıştır):
+Hesaplamalar oda sıcaklığındaki standart SI fiziksel sabitleri kullanılarak aşağıdaki 8 malzeme için eşzamanlı gerçekleştirilir (Suyun özgül ısısı $c_{su} = 1\text{ J/kg}\cdot\text{K}$ sabit olarak tanımlanmıştır):
 
 | İndis | Malzeme | Özgül Isı $c$ ($\text{J/kg}\cdot\text{K}$) | Özkütle $\rho$ ($\text{kg/m}^3$) | Boyca Uzama $\alpha$ ($1/\text{K}$) | Isı İletkenliği $k$ ($\text{W/m}\cdot\text{K}$) |
 | :---: | :--- | :---: | :---: | :---: | :---: |
